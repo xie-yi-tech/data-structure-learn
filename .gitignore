@@ -1,0 +1,9 @@
+#忽略Visual Studio缓存文件
+.vs/
+*.vsidx
+
+#忽略所有日志文件
+*.log
+
+#忽略所有名为temp的文件夹
+temp/

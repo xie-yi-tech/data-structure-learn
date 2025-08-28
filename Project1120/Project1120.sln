@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34310.174
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LinkList", "Project1120\Project1120.vcxproj", "{9D910C48-9322-4B06-A28E-0B24705BDC79}"
+EndProject
+Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "text .c", "..\text .c\x64\Debug\text .c.exe", "{6414C27F-1198-49CC-BB99-35B389B09056}"
+	ProjectSection(DebuggerProjectSystem) = preProject
+		PortSupplier = 00000000-0000-0000-0000-000000000000
+		Executable = C:\Users\谢依i\source\repos\text .c\x64\Debug\text .c.exe
+		RemoteMachine = 芜湖
+		StartingDirectory = C:\Users\谢依i\source\repos\text .c\x64\Debug
+		Environment = 默认值
+		LaunchingEngine = 00000000-0000-0000-0000-000000000000
+		UseLegacyDebugEngines = No
+		LaunchSQLEngine = No
+		AttachLaunchAction = No
+		IORedirection = Auto
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9D910C48-9322-4B06-A28E-0B24705BDC79}.Debug|x64.ActiveCfg = Debug|x64
+		{9D910C48-9322-4B06-A28E-0B24705BDC79}.Debug|x64.Build.0 = Debug|x64
+		{9D910C48-9322-4B06-A28E-0B24705BDC79}.Debug|x86.ActiveCfg = Debug|Win32
+		{9D910C48-9322-4B06-A28E-0B24705BDC79}.Debug|x86.Build.0 = Debug|Win32
+		{9D910C48-9322-4B06-A28E-0B24705BDC79}.Release|x64.ActiveCfg = Release|x64
+		{9D910C48-9322-4B06-A28E-0B24705BDC79}.Release|x64.Build.0 = Release|x64
+		{9D910C48-9322-4B06-A28E-0B24705BDC79}.Release|x86.ActiveCfg = Release|Win32
+		{9D910C48-9322-4B06-A28E-0B24705BDC79}.Release|x86.Build.0 = Release|Win32
+		{6414C27F-1198-49CC-BB99-35B389B09056}.Debug|x64.ActiveCfg = Release|x64
+		{6414C27F-1198-49CC-BB99-35B389B09056}.Debug|x86.ActiveCfg = Release|x64
+		{6414C27F-1198-49CC-BB99-35B389B09056}.Release|x64.ActiveCfg = Release|x64
+		{6414C27F-1198-49CC-BB99-35B389B09056}.Release|x86.ActiveCfg = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CC249BED-9EA6-4331-9DC7-A21980DB7858}
+	EndGlobalSection
+EndGlobal
